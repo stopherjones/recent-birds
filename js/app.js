@@ -281,6 +281,10 @@ async function loadInat(lat,lng){
       status(`iNaturalist: searching within ${km} km…`);
       const u=new URL(INAT_API);
       u.searchParams.set('lat',lat);u.searchParams.set('lng',lng);u.searchParams.set('radius',String(km));
+      const today=new Date();
+      const start=new Date(today.getTime()-7*24*60*60*1000);
+      u.searchParams.set('d1',start.toISOString().slice(0,10));
+      u.searchParams.set('d2',today.toISOString().slice(0,10));
       u.searchParams.set('quality_grade','research');
       u.searchParams.set('photos','true');u.searchParams.set('rank','species');
       u.searchParams.set('order','desc');u.searchParams.set('order_by','observed_on');
