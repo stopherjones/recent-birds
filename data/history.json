@@ -1,8 +1,8 @@
 {
   "gragoo": {
     "firstSeen": "2026-11-05 18:30",
-    "lastSeen": "2026-12-07 08:15",
-    "absenceDays": 2
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 3
   },
   "mutswa": {
     "firstSeen": "2026-11-05 18:30",
@@ -11,8 +11,8 @@
   },
   "mallar3": {
     "firstSeen": "2026-11-05 18:30",
-    "lastSeen": "2026-12-09 08:27",
-    "absenceDays": 4
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 1
   },
   "rinphe1": {
     "firstSeen": "2026-11-05 18:30",
@@ -21,8 +21,8 @@
   },
   "cowpig1": {
     "firstSeen": "2026-11-05 18:30",
-    "lastSeen": "2026-12-09 10:32",
-    "absenceDays": 1.1
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 0.9
   },
   "commoo3": {
     "firstSeen": "2026-11-05 18:30",
@@ -51,7 +51,7 @@
   },
   "eucdov": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "comkin1": {
@@ -66,62 +66,62 @@
   },
   "eurmag1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "eurjac": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "rook1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 10:32",
-    "absenceDays": 2.1
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 0.9
   },
   "carcro1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 10:32",
-    "absenceDays": 1.1
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 0.9
   },
   "blutit": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "gretit1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "lottit1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "winwre4": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "eurbla": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "eurrob1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "dunnoc1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "houspa": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "meapip1": {
@@ -131,7 +131,7 @@
   },
   "comcha": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "hawfin": {
@@ -141,8 +141,8 @@
   },
   "eurgre1": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-07 08:15",
-    "absenceDays": 1
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 3
   },
   "redpol1": {
     "firstSeen": "2026-11-05 08:23",
@@ -151,7 +151,7 @@
   },
   "eurgol": {
     "firstSeen": "2026-11-05 08:23",
-    "lastSeen": "2026-12-09 08:27",
+    "lastSeen": "2026-12-10 08:17",
     "absenceDays": 1
   },
   "reebun": {
@@ -216,8 +216,8 @@
   },
   "grecor": {
     "firstSeen": "2026-11-03 07:45",
-    "lastSeen": "2026-12-09 10:32",
-    "absenceDays": 6
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 0.9
   },
   "eurspa1": {
     "firstSeen": "2026-11-03 07:45",
@@ -256,8 +256,8 @@
   },
   "redwin": {
     "firstSeen": "2026-11-03 07:45",
-    "lastSeen": "2026-12-09 08:27",
-    "absenceDays": 3
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 1
   },
   "stonec4": {
     "firstSeen": "2026-11-03 07:45",
@@ -266,8 +266,8 @@
   },
   "whiwag": {
     "firstSeen": "2026-11-03 07:45",
-    "lastSeen": "2026-12-07 08:15",
-    "absenceDays": 2
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 3
   },
   "eurlin1": {
     "firstSeen": "2026-11-03 07:45",
@@ -301,8 +301,8 @@
   },
   "goldcr1": {
     "firstSeen": "2026-11-06 08:33",
-    "lastSeen": "2026-12-09 08:27",
-    "absenceDays": 5.9
+    "lastSeen": "2026-12-10 08:17",
+    "absenceDays": 1
   },
   "norsho": {
     "firstSeen": "2026-11-04 11:30",
